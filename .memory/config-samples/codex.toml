@@ -1,0 +1,9 @@
+# Codex CLI — ⚠️ 待核实
+# OpenAI Codex CLI 支持 MCP，配置文件为 ~/.codex/config.toml
+# 以下为基于 Codex MCP 文档推断的格式，官方文档站当前不稳定（大量 404）
+# 请以官方最新文档为准: https://learn.chatgpt.com/docs/codex/extend/mcp
+#
+# ~/.codex/config.toml
+[mcp_servers.obsidian-memory]
+command = "python"
+args = ["${VAULT}/.memory/server/memory_mcp.py"]

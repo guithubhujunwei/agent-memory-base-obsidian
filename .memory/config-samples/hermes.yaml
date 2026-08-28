@@ -1,0 +1,6 @@
+# Hermes Agent — ~/.hermes/config.yaml
+# 也支持: hermes import-agent claude-code  一键迁移 Claude Code 配置
+mcp_servers:
+  obsidian-memory:
+    command: "python"
+    args: ["${VAULT}/.memory/server/memory_mcp.py"]

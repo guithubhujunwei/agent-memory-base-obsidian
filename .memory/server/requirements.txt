@@ -1,0 +1,8 @@
+# Obsidian Memory MCP Server 依赖
+# 核心依赖（必需）
+mcp>=1.2.0
+
+# 向量检索（可选，设 OBSIDIAN_VECTOR=1 时启用）
+# 不装也能跑，纯 FTS + 图遍历召回
+fastembed>=0.3.0
+sqlite-vec>=0.1.6

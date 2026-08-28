@@ -1,0 +1,13 @@
+# 派生产物，每台机器就地重建，不同步
+index.db
+index.db-journal
+index.db-wal
+index.db-shm
+
+# 向量缓存
+vectors.bin
+
+# Python
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,10 @@
+# OpenClaw — 基于 Claude Code 协议，MCP 配置同 Claude Code
+# 放项目根目录 .mcp.json 或全局配置
+{
+  "mcpServers": {
+    "obsidian-memory": {
+      "command": "python",
+      "args": ["${VAULT}/.memory/server/memory_mcp.py"]
+    }
+  }
+}

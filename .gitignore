@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 派生索引，每台机器就地重建，不同步
+.memory/index.db
+.memory/index.db-journal
+.memory/index.db-wal
+.memory/index.db-shm
+.memory/vectors.bin
+
+# Obsidian
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json

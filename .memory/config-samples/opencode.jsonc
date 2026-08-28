@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "obsidian-memory": {
+      "type": "local",
+      "command": ["python", "${VAULT}/.memory/server/memory_mcp.py"],
+      "enabled": true
+    }
+  }
+}
